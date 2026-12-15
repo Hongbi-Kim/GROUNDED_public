@@ -18,4 +18,4 @@
 | v3 | [11_v3_graph.py](v3/11_v3_graph.py) | 아키·테오·베리 LangGraph 연결: 동시 검색 → 점검 → 보강 → 조건부 재점검 | 1차 검색 **−45%**, 비용 +5% |
 
 실행 요구사항: 대부분 표준 라이브러리만. `10`은 `pydantic`, `11`은 `langgraph`.
-수치의 측정 방법과 한계는 저장소 README의 [Agent Evolution](../README.md#agent-evolution--v1--v2--v3) 참고.
+수치의 측정 방법과 한계는 [Agent Evolution](../docs/agent-evolution.md) 참고.
